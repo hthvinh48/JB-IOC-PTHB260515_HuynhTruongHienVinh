@@ -5,7 +5,6 @@ import com.example.studentservice.dto.req.CourseEnrollRequest;
 import com.example.studentservice.dto.res.CourseResponse;
 import com.example.studentservice.entity.Student;
 import com.example.studentservice.repository.StudentRepository;
-import feign.Feign;
 import feign.FeignException;
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
